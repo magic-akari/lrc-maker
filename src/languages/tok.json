@@ -1,0 +1,91 @@
+{
+    "languageName": "toki pona",
+    "app": {
+        "name": "ilo pi toki kalama",
+        "fullname": "ilo pi toki kalama pi jan Akali"
+    },
+    "header": {
+        "home": "lipu open",
+        "editor": "lipu nimi",
+        "synchronizer": "lipu tenpo",
+        "gist": "lipu awen",
+        "preferences": "lipu ante"
+    },
+    "audio": {
+        "loadAudio": "o pana e kalama",
+        "play": "o open",
+        "pause": "o awen",
+        "replay5s": "o tawa  tenpo pini",
+        "forward5s": "o tawa tenpo kama",
+        "resetRate": "o pona e wawa tenpo",
+        "error": [
+            "pakala kalama",
+            "kepeken kalama li pini",
+            "pakala linluwi",
+            "mi ken ala kepeken kalama",
+            "mi sona ala e nasin kalama"
+        ]
+    },
+    "loadAudio": {
+        "file": "lipu",
+        "url": "nimi linluwi",
+        "loadFile": "o luka lon ni anu pana e lipu tawa ni"
+    },
+    "home": {
+        "tips": "nasin kepeken",
+        "tipForLyricText": "o tawa lipu nimi o pana e nimi.",
+        "tipForUploadAudio": "o pana e kalama kepeken nena anpa pi poka open.",
+        "tipForSynchronizer": "o tawa lipu tenpo o tenpo e nimi :)",
+        "tipTopLeft": "ni la sina tawa lipu ni",
+        "tipTopRight": "ni la sina tawa lipu ante",
+        "tipBottomLeft": "ni la sina ken pana e kalama o lawa e ona",
+        "tipBottomRight": "ni la sina ken ante e wawa tenpo"
+    },
+    "editor": {
+        "metaInfo": "sona kalama",
+        "album": "sike",
+        "title": "nimi",
+        "artist": "mama",
+        "uploadText": "o pana e nimi",
+        "copyText": "o jo e ale",
+        "downloadText": "o lipu e nimi ni",
+        "saveToGist": "o pana tawa lipu GitHub",
+        "saveFileName": "nimi lipu",
+        "utils": "ilo kin"
+    },
+    "gist": {
+        "newTokenTip": "nimi ken pi lipu GitHub la mi ken awen e sona lon lipu GitHub",
+        "newTokenButton": "o pali e nimi ken sin",
+        "newGistTip": "o pali e lipu sona lili anu pana e nimi pi lipu sona lili",
+        "newGistRepoButton": "o pali e lipu sona lili",
+        "gistIdPlaceholder": "nimi lipu",
+        "info": "sona",
+        "clearTokenAndGist": "o weka e nimi ken e nimi lipu"
+    },
+    "preferences": {
+        "version": "sin",
+        "commitHash": "nimi sin",
+        "updateTime": "tenpo sin",
+        "repo": "lipu ilo",
+        "help": "sona ilo",
+        "language": "toki",
+        "builtInAudio": "o kepeken ilo kalama pi ilo linluwi",
+        "spaceButton": "nena tenpo",
+        "showWaveform": "palisa tenpo pi sitelen kalama",
+        "themeColor": "kule ilo",
+        "lrcFormat": "nasin lipu",
+        "fixed": "lili nanpa",
+        "leftSpace": "kon open",
+        "rightSpace": "kon meso",
+        "clearCache": "o weka e sona awen",
+        "themeMode": {
+            "label": "nasin kule",
+            "auto": "sama ilo",
+            "light": "walo",
+            "dark": "pimeja"
+        }
+    },
+    "notify": {
+        "audioLoaded": "mi kepeken kalama."
+    }
+}
